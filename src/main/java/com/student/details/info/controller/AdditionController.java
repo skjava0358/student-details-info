@@ -30,14 +30,17 @@ public class AdditionController {
 
     @GetMapping("/subtract/{a}/{b}")
     public double subtracttwono(@PathVariable double a, @PathVariable double b) {
-
         return service.subtract(a, b);
     }
 
     @PostMapping("/multiplication/of/two/numbers")
     public int multiply(@RequestBody AdditionRequest request) {
+
         return service.multiplication(request);
     }
+
+    @GetMapping("/division/{a}/{b}")
+    public double dividetwonumbers(@PathVariable double a, @PathVariable double b) {
+        return service.division(a, b);
+    }
 }
-
-

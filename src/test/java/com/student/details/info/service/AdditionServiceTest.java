@@ -1,4 +1,4 @@
-package com.example.addition.service;
+package com.student.details.info.service;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

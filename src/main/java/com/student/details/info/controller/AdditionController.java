@@ -1,7 +1,7 @@
-package com.example.addition.controller;
+package com.student.details.info.controller;
 
-import com.example.addition.model.AdditionRequest;
-import com.example.addition.service.AdditionService;
+import com.student.details.info.model.AdditionRequest;
+import com.student.details.info.service.AdditionService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
@@ -27,6 +27,9 @@ public class AdditionController {
     public int getno(@PathVariable int a, @PathVariable int b) {
         return service.retrievsum(a, b);
     }
-
+    @GetMapping("/subtract/{a}/{b}")
+    public double subtracttwono(@PathVariable double a, @PathVariable double b){
+        return service. subtract(a,b);
+    }
 }
 

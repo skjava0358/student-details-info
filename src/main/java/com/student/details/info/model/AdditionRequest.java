@@ -1,4 +1,4 @@
-package com.example.addition.model;
+package com.student.details.info.model;
 
 public class AdditionRequest {
     private Integer a;

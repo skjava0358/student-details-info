@@ -28,5 +28,9 @@ public class AdditionService {
         return mul;
 
     }
+    public double division(double a, double b){
+         double divide = a/b;
+         return divide;
+    }
 }
 

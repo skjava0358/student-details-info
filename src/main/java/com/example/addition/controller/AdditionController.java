@@ -10,28 +10,23 @@ public class AdditionController {
 
     private final AdditionService additionService;
 
-   public AdditionController(AdditionService additionService) {
+    public AdditionController(AdditionService additionService) {
         this.additionService = additionService;
     }
 
-   // @GetMapping("/retrieve")
-   // public String getStudentDetails(@RequestBody AdditionRequest request) {
-       // return "Student Details received";
 
+    @Autowired
+    AdditionService service;
 
-    // @PostMapping("/save")
-    // public ResponseEntity<Integer> add(@RequestBody AdditionRequest request) {
-    //   int result = additionService.add(request.getA(), request.getB());
-    //  return ResponseEntity.ok(result);
-    @Autowired AdditionService service;
     @PostMapping("/sum/of/twonumbers/")
     public int save(@RequestBody AdditionRequest request) {
         return service.inserttwono(request);
     }
-        @GetMapping("/fetch/twonumbers/{a}/{b}")
-        public int getno(@PathVariable int a, @PathVariable int b){
-        return service.retrievsum( a,b);
-        }
+
+    @GetMapping("/fetch/twonumbers/{a}/{b}")
+    public int getno(@PathVariable int a, @PathVariable int b) {
+        return service.retrievsum(a, b);
+    }
 
 }
 

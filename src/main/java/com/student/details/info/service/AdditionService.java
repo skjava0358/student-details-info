@@ -1,6 +1,6 @@
-package com.example.addition.service;
+package com.student.details.info.service;
 
-import com.example.addition.model.AdditionRequest;
+import com.student.details.info.model.AdditionRequest;
 import org.springframework.stereotype.Service;
 
 @Service
@@ -15,5 +15,10 @@ public class AdditionService {
         int sum = a + b;
         return sum;
     }
+    public double subtract(double a, double b){
+        double sub = a - b;
+        return sub;
 
-}
+        }
+    }
+
